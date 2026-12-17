@@ -1,0 +1,105 @@
+#EXTM3U
+#EXTINF:-1 tvg-logo="http://108.175.13.7/logo/f8a22b37fd781c0c525a7478.png" group-title="Deportes",DSports (Opción 1)
+https://bufaloweb.com/bufalo9/tracks-v3a1/mono.ts.m3u8
+#EXTINF:-1 tvg-logo="http://108.175.13.7/logo/f8a22b37fd781c0c525a7478.png" group-title="Deportes",DSports (Opción 2)
+https://s2.bufaloweb.com/bufalo9/index.m3u8
+#EXTINF:-1 tvg-name="DSPORTS 2 ARG" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/83/DSports2.png" group-title="Deportes",DSports 2 HD
+http://dalive.site:8080/WGZNTW1IbldIa0crKzRPYlpYMTgxdk43RVNHRWhqL1FOeGxrUVdTYXJjND0
+#EXTINF:-1 tvg-id="TNT SPORTS PREMIUM.ar" tvg-name="TNT SPORTS PREMIUM" CUID="32" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhFGKqUAU9_m8xAypVgs44ZuoQCaMoaXAMvLHC0YRY_bD6LLYCTFXLw18eYTN1zV2TkR1P3E4mIPlyYus7nOEkk0ws29Gc2uyQj-X_0-qvWsxa5NAGE7lnCsJMThrgOoBdE930AxpzpXQyHfkr2M3oBvFUvKXvTt-Yo-5uBmbHUTzwKntbgwJhcTrF0nEs/s200/472970723_600071056130905_7686830705336578560_n.png" group-title="Deportes",TNT Sports Premium
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+https://joy.nx-pc.edge-apps.net/hls/hg35c-k15n6-nn351-lje0m.m3u8
+#EXTINF:-1 tvg-id="ESPN 2 A" tvg-logo="https://iili.io/JKrdO5x.png" group-title="Deportes",ESPN 2 (Opción 1)
+http://191.97.14.162:8000/play/a016/index.m3u8
+#EXTINF:-1 tvg-id="ESPN.2.Arg.co" tvg-name="ESPN 2 (Arg)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/22/ESPN2_2006.svg/revision/latest/scale-to-width-down/1000?cb=20200105155601&path-prefix=es" group-title="Deportes",ESPN 2 (Opción 2)
+http://181.78.14.26:4000/play/a02p/index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN 2 HD (Opción 3)
+http://179.1.199.50:9000/play/a05n/index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN 3 HD
+http://179.1.199.50:9000/play/a061/index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN 4 HD
+http://179.1.199.50:9000/play/a07f/index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN 5 HD
+http://179.1.199.50:9000/play/a082/index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN 6 HD
+http://179.1.199.50:9000/play/a062/index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN 7 HD
+http://179.1.199.50:9000/play/a01j/index.m3u8
+#EXTINF:-1 group-title="Deportes",ESPN HD
+http://179.1.199.50:9000/play/a05t/index.m3u8
+#EXTINF:-1 tvg-id="ESPN PREMIUM.ar" tvg-name="ESPN PREMIUM" CUID="32" tvg-logo="https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEifAvhv6KpqU-k2oz-q8WYx-4xxhQ-VFb-6v6uE5w9e9xGiLTVqfnvuj_VLFJfhnQU3G6oZrGNupI5rv9WRM-_GSsZpi9zdqIpT2ZHMx0BOP7lev64k0FSzLWOGV1mHY1VmsOXENBihGDWlbO6Jy52LfGALpDEDiLU0NhPZziVvowWf0RvIX0NhPZziVvowWf0RvIX0xluoF_M-k/s200/789-removebg-preview.png" group-title="Deportes",ESPN Premium (Opción 1)
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Linux; Android 15; Pixel 8) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0.0.0 Mobile Safari/537.36
+https://joy.nx-pc.edge-apps.net/hls/56cl9-6dffj-hb9op-hik52.m3u8
+#EXTINF:-1 tvg-id="TyCSports.ar" tvg-logo="https://pbs.twimg.com/profile_images/1571906658581856258/_Yrzet08_400x400.jpg" group-title="Deportes",TyC Sports (Opción 1)
+http://38.44.109.41:8003/play/a02l/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN Premium Argentina" tvg-logo="http://108.175.13.7/logo/594b46397b9c76692680f39c.png" group-title="Deportes",ESPN Premium (Opción 2)
+http://108.175.13.7/live/c71cbb32-44a4-40eb-a402-0a6c9b1a4cb2/5abefe66e80584e3/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Fox Sports" tvg-logo="http://108.175.13.7/logo/4e936ad790e5fe70e7e78391.png" group-title="Deportes",Fox Sports
+http://108.175.13.7/live/c71cbb32-44a4-40eb-a402-0a6c9b1a4cb2/b1cae71319c27b8b/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Fox Sports 2" tvg-logo="http://108.175.13.7/logo/41caeeca134bd81cbdc49820.png" group-title="Deportes",Fox Sports 2
+http://108.175.13.7/live/c71cbb32-44a4-40eb-a402-0a6c9b1a4cb2/337e6457183cd51c/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Fox Sports 3" tvg-logo="http://108.175.13.7/logo/4f9502ae210a65621f9f28cc.png" group-title="Deportes",Fox Sports 3
+http://108.175.13.7/live/c71cbb32-44a4-40eb-a402-0a6c9b1a4cb2/1eea42910cf56d28/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TyC Sports" tvg-logo="http://108.175.13.7/logo/5e0220b80f00a8ad4fa27791.png" group-title="Deportes",TyC Sports (Opción 2)
+http://108.175.13.7/live/c71cbb32-44a4-40eb-a402-0a6c9b1a4cb2/d3a1fbf796c305e8/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN Argentina" tvg-logo="http://108.175.13.7/logo/8a45b816d656ab711a85fab4.png" group-title="Deportes",ESPN Argentina
+http://108.175.13.7/live/c71cbb32-44a4-40eb-a402-0a6c9b1a4cb2/8d37e0cb7c403a57/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 2" tvg-logo="http://108.175.13.7/logo/b8493953b772336ca314e8a1.png" group-title="Deportes",ESPN 2 (Opción 4)
+http://108.175.13.7/live/c71cbb32-44a4-40eb-a402-0a6c9b1a4cb2/d17a5dbbec8eef17/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 3" tvg-logo="http://108.175.13.7/logo/461993e947d41352e1bd59e6.png" group-title="Deportes",ESPN 3 (Opción 2)
+http://108.175.13.7/live/c71cbb32-44a4-40eb-a402-0a6c9b1a4cb2/cf712563ef462594/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 4" tvg-logo="http://108.175.13.7/logo/aedf5c1eb4b3e27316440095.png" group-title="Deportes",ESPN 4 (Opción 2)
+http://108.175.13.7/live/c71cbb32-44a4-40eb-a402-0a6c9b1a4cb2/48cd58307bc773ed/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 5" tvg-logo="http://108.175.13.7/logo/d8396f1020e4fa8520a2de9c.png" group-title="Deportes",ESPN 5 (Opción 2)
+http://108.175.13.7/live/c71cbb32-44a4-40eb-a402-0a6c9b1a4cb2/9b869eabe561246d/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 6" tvg-logo="http://108.175.13.7/logo/1898d494a53b959bb70ac545.png" group-title="Deportes",ESPN 6 (Opción 2)
+http://108.175.13.7/live/c71cbb32-44a4-40eb-a402-0a6c9b1a4cb2/a9b25ea29512d42c/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="ESPN 7" tvg-logo="http://108.175.13.7/logo/af83a6ac17b2968d8c626325.png" group-title="Deportes",ESPN 7 (Opción 2)
+http://108.175.13.7/live/c71cbb32-44a4-40eb-a402-0a6c9b1a4cb2/b14757a936bc2347/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DirecTV Sports" tvg-logo="http://108.175.13.7/logo/f8a22b37fd781c0c525a7478.png" group-title="Deportes",DirecTV Sports
+http://108.175.13.7/live/c71cbb32-44a4-40eb-a402-0a6c9b1a4cb2/d235eba32f92e572/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="DirecTV Sports 2" tvg-logo="http://108.175.13.7/logo/ba40c5412fd3058ce6df9b20.png" group-title="Deportes",DirecTV Sports 2
+http://108.175.13.7/live/c71cbb32-44a4-40eb-a402-0a6c9b1a4cb2/395f8892614f9376/index.m3u8
+#EXTINF:-1 tvg-id="TN A" tvg-logo="https://i.postimg.cc/XvnBmg9w/tn.png" group-title="Noticias",TN HD
+https://dai.google.com/linear/hls/event/5OEEtA9FR-yrvhNE5K8PQQ/master.m3u8
+#EXTINF:-1 tvg-logo="https://i.postimg.cc/3RL18YkS/Telefe.png" group-title="Noticias",Telefe SD (Opción 1)
+http://dalive.site:8080/UjVsOVU0dmVoQXJ2WUQ0dzVmbXZGci9MdlQ4dk43RVNHRWhqL1FOeGxrUVdTYXJjND0
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/buenos-aires/CHtelefe.png" group-title="Noticias",Telefe (Opción 2)
+http://cdn-abc.xyz:2086/CanalesVen/NF8sq6nCEq/108795
+#EXTINF:-1 xm-ott="{ID}" tvg-id="Telefe.ar" tvg-name="Telefe | ARG ❆ " tvg-logo="https://i.postimg.cc/3RL18YkS/Telefe.png" group-title="Noticias",Telefe (Opción 3)
+http://bestpmp.cloud:2052/202604dari26/2026dari3335/630380
+#EXTINF:-1 CUID="162" tvg-name="Discovery Science" tvg-logo="https://geo.edge.pontiscloud.com:9002/images/261/CH_LOGO/800/542/0/0/9654717907493.png" tvg-id="DiscoveryScience.ar" group-title="Documentales",Discovery Science
+http://179.1.199.50:9000/play/a00h/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Discovery Channel HD" tvg-logo="https://iili.io/JKgcFR4.png" group-title="Documentales",Discovery Channel HD
+http://179.1.199.50:9000/play/a05k/index.m3u8
+#EXTINF:-1 group-title="Documentales",Discovery Theater HD
+http://179.1.199.50:9000/play/a04e/index.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/CINECITY2023/cinecity/refs/heads/cinecity.net/logos/cultura/CHanimalplanet.png" group-title="Documentales",Animal Planet
+http://45.167.1.136:8000/play/a03i
+#EXTINF:-1 tvg-id="" tvg-name="History Channel" group-title="Documentales",History Channel
+http://179.1.199.50:9000/play/a05b/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Home & Health HD" group-title="Documentales",Home & Health HD
+http://179.1.199.50:9000/play/a00u/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Discovery Kids HD" tvg-logo="https://i.imgur.com/0iNQvoL.png" group-title="Infantiles",Discovery Kids HD
+http://179.1.199.50:9000/play/a00s/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="Cartoonito" group-title="Infantiles",Cartoonito
+http://179.1.199.50:9000/play/a05r/index.m3u8
+#EXTINF:-1 group-title="Infantiles",Nick Jr
+http://45.170.130.224:8000/play/a03p/index.m3u8
+#EXTINF:-1 group-title="Infantiles",Nickelodeon
+http://45.170.130.224:8000/play/a00q/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TNT HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Cine y Series",TNT HD (Opción 1)
+http://179.1.199.50:9000/play/a060/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TNT HD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Cine y Series",TNT HD (Opción 2)
+http://191.97.14.162:8000/play/a05h/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="TNT Series" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/75/TNT_Series_Logo_2016.png" group-title="Cine y Series",TNT Series
+http://179.1.199.50:9000/play/a022/index.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/QjX0fqW/cienmax1.png" group-title="Cine y Series",Cinemax
+http://179.1.199.50:9000/play/a01q/index.m3u8
+#EXTINF:-1 tvg-name="Cinecanal" tvg-logo="https://d18o29lhcg4kda.cloudfront.net/fit-in/360x270/Y2gwMTAwMDAwMDAwMTA0X2xpbmVhcl9jaGFubmVsX3NzbGE_11002_LOGO_360x270.png?timestamp=1778940911589" group-title="Cine y Series",Cinecanal HD
+http://179.1.199.50:9000/play/a06j/index.m3u8
+#EXTINF:-1 tvg-id="" tvg-name="HBO MUNDI" tvg-logo="https://i.ibb.co/7YQtS3q/hbomundi.png" group-title="Cine y Series",HBO Mundi
+http://45.5.57.132:8000/play/a03c/index.m3u8
+#EXTINF:-1 tvg-id="HBOXTREM" tvg-name="HBO XTREME" tvg-logo="https://i.ibb.co/LNfZmpK/hbo-extreme.png" group-title="Cine y Series",HBO Xtreme
+http://45.5.57.132:8000/play/a059/index.m3u8
+#EXTINF:-1 tvg-id="TCM" tvg-name="TCM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ef/Turner_Classic_Movies_%28TCM%2C_Latin_America%29_-_2015_logo.png" group-title="Cine y Series",TCM
+http://186.33.26.18:8000/play/a0nu/index.m3u8
